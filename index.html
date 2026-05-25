@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon portefolio</title>
+    <style>
+        body{
+            font-family: 'poppins', sans-serif;
+            background-color: #333333;
+            color: aliceblue;
+            padding: 0;
+            margin: 0;
+            
+        }
+        nav ul {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 25px;
+            padding: 0;
+            margin: 20px 0 ;
+            list-style-type: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: aliceblue;
+            font-family: 'poppins', sans-serif;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #0066cc;
+        }
+        @media(max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: left;
+            padding: 10px 20px;
+            background-color: #333333;
+            position: fixed;
+            width: 98%;
+            top: 0;
+            
+            
+        
+            
+
+            
+        }
+        nav .logo{
+      font-size: 20px;
+      font-weight: 600;
+      color: rgb(172, 90, 172);
+      margin-right: auto;
+    }
+
+    .accueil {
+        background: linear-gradient(135deg, #7158bc, #4681cc);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        height: 350px;
+        padding-top: 100px;
+          }
+
+    .boutton{
+        background-color: white;
+        color: white;
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        border-radius: 20px;   
+
+    }
+    .boutton a {
+        text-decoration: none;
+    }
+
+    .accueil h1{
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+    @media(max-width:600px){
+        .accueil{
+            display: flex;
+            min-height: 90px;
+            padding: 30px 15px;
+            flex-direction: column;
+            align-items: flex-start;
+            margin-top: 200px;
+        }
+        .accueil h1{
+            font-size: 1,8rem;
+            max-width: 100%;
+        }
+        .sous-titre{
+            font-size: 0,95rem;
+            margin-bottom: 30px;
+            max-width: 100%;
+        }
+
+        .bouttons{
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 100%;
+            gap: 10px;
+            padding: 0 10px;
+            
+        }
+
+        .boutton{
+            width: 100%;
+            padding: 12px 16px;
+            font-size: 0,95rem;
+        }
+
+        
+            
+        
+    }
+    .Apropos{
+        display: flex;
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 24px;
+        background-color: #362d61;
+        color: #f8fafc;
+        border-radius: 12px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 1);
+        height: 1000;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 10px;
+
+            }
+   .title{
+    font-size: 2rem;
+    margin-bottom: 5px;
+    position: relative;
+    color: #38bdf8;
+   }
+   .section-ligne {
+      width: 50px;
+      height: 4px;
+      background-color: rgb(238, 12, 170);
+      border-radius: 2px;
+      margin-bottom: 20px;
+      
+    }
+    
+    .photo-apropos {
+      width: 100px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, purple, pink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 50px;
+      flex-shrink: 0;
+      
+      
+    }
+
+     .apropos-texte {
+      flex: 1;
+      min-width: 250px;
+    }
+    .apropos-texte p{
+        line-height: 1.2;
+        margin-bottom: 20px;   
+    }
+
+    .info-list{
+        margin-top: 10px;
+    }
+    .info {
+      display: flex;
+      gap: 10px;
+      padding: 0px 0;
+      font-size: 14px;
+      
+      }
+      .apropos-contenu {
+      display: flex;
+      gap: 50px;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      
+    }
+
+    .info .label {
+      color: var(--gris);
+      min-width: 110px;
+    }
+
+    .info .valeur {
+      font-weight: 600;
+      color: var(--texte);
+    }
+    .reponse-info{
+        transform: translateY(-13.5px);
+
+    }
+    @media(max-width:600px) {
+        .apropos-contenu{
+            flex-direction: column;
+            text-align: center;
+            gap: 15px;
+            padding: 15px;
+        }
+    }
+
+    .card-formation{
+        display: flex;
+        align-items: center;
+        background-color: #d489c8;
+        color: rgb(10, 9, 9);
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 15px;
+        box-shadow: 0 4px 12px rgba(0, O, 0, 0.05);
+        max-width: 800px;
+        padding: 10px;
+        margin: 30px;
+        opacity: 70%;
+    }
+    .formation h2{
+        margin-left: 10px;
+        
+    }
+
+    .logo{
+        width: 50px;
+        height: 50px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        margin-right: 20px;
+
+    }
+    .information{
+        flex: 1;
+
+    }
+    .en-cours{
+        padding: 6px 14px;
+        border-radius: 20px;
+        border-style: none;
+        background-color: rgba(223, 226, 223, 0.74);
+        color: #e60808;
+    }
+    @media(max-width:600px){
+        .card-formation{
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 15px;
+            padding: 15px;
+        }
+        .logo{
+            margin-right: 0px;
+
+        }
+    }
+
+
+    .compétences{
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 20px;
+        font-family: Arial, sans-serif;
+    }
+     .compétences h2 {
+        color: #4a43a8;
+     }
+    
+     .competences-grille{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 5px;
+        height: 400px;
+        justify-content: center;
+     }
+
+     .card-competence{
+        background-color: #474040;
+        border: 2px solid #e0dbf5;
+        border-top: 5px solid #6c5ce7;
+        border-radius: 15px;
+        padding: 30px  30px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+        align-items: center;
+        justify-content: center;
+
+     }
+
+     .card-competence h3{
+        color: #dd6aa3;
+        margin: 0 0 10px 0;
+        font-size: 1.3rem;
+        
+     }
+     .pourcentage{
+        width: 150px;
+        height: 10px;
+        border-radius: 10px;
+        border-style: none;
+        overflow: hidden;
+
+     }
+     .progression{
+        font-size: 15px;
+        margin-bottom: 12px;
+     }
+
+     .contact{
+        background: linear-gradient(135deg, #7158bc, #4681cc);
+        padding:40px 20px ;
+        text-align: center;
+        font-family: arial, sans serif;
+        max-width: 1000px;
+        margin: 30px auto;
+     }
+     .separation-ligne{
+        width: 50px;
+        height: 4px;
+        background-color: white;
+        margin: 0 auto 25px auto;
+        border-radius: 4px;
+
+     }
+     .reseaux{
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+     }
+
+     @media(max-width: 600px){
+        .reseaux{
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .footer{
+            font-size: 0.8rem;
+        }
+     }
+
+
+
+     .footer{
+        margin-top:10px ;
+        height: -5px ;
+        padding:-5px;
+        text-align: center;
+        font-size: 13px;
+
+     }
+
+     .images{
+        width: 350px;
+        height: 300PX;
+        padding-left: 0px;
+        border-radius: 20px;
+        padding-top: 15px;
+        
+        
+     }
+    .projet1{
+        background-color: #3f3a3a;
+        width: 380px;
+        border-radius: 30px;
+        border-bottom: 80px;
+        height: 550PX ;
+        margin: 20px;
+        padding-left: 25px;
+        margin-right: 25px;
+        margin-top: 10px;
+    }
+     
+    .projet2{
+        background-color: #3f3a3a;
+        width: 380px;
+        border-radius: 30px;
+        border-bottom: 80px;
+        height: 550PX ;
+        margin: 20px;
+        padding-left: 25px;
+        margin-right: 25px;
+        margin-top: 10px;
+        }
+
+        @media(max-width=600px){
+        .Mesprojet{
+            padding: 1rem;
+            gap:1,5rem;
+            display: flex;
+            flex-direction: row;
+            
+
+        }
+
+        }
+   
+    
+     
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+    
+
+
+
+
+
+
+
+        
+        
+    
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="presenttion"></div>
+        <div class="logo">Portefolio</div>
+        
+        <ul>
+           <a href="#A propos">  <li>A propos</li> </a>
+           <a href="#formation-en-cours">  <li>Formations</li></a>
+           <a href="#mescompétences">  <li>Compétences </li></a>
+           <a href="#Mes projets">  <li>Projets</li></a>
+           <a href="#contact">  <li>Contact</li></a>
+
+        </ul>
+    </nav>
+
+    <section class="accueil" id="accueil">
+        
+
+        <h1>ADIDIGUE ASSIENE FRANCHESCA ASHANTI</h1>
+        <P class="sous-titre">Etudiante en genie informatique, orientée UI/UX designer - Niveau 1</P>
+       <div class="bouttons"> <button class="boutton"> <a href="#Mes projets">Voir mes projets </a> </button>
+        <button class="boutton"><a href="#contact">Me contacter</a></button>
+       </div>
+    </section>
+
+
+    <section class="Apropos" id="A propos">
+        <h2 class="title">A propos de moi</h2>
+        <div class="section-ligne"></div>
+
+        <div class="apropos-contenu">
+
+        <div class="photo-apropos">🎓</div>
+        <div class="apropos-texte">
+        <p>Je m'appelle ADIDIGUE FRANCHESCA. Je suis étudiante en génie informatique, passionnée du design des interfaces utilisateurs et de l'expérience utilisateur. Actuellement en formation , j'apprends les bases du HTML, CSS et de la conception web. </p>
+        <p>En dehors des études, j'aime la musique, la danse. Je suis convaincu que la technologie peut changer positivement les choses et j'ai envie d'y contribuer  </p>
+        </div>
+        <div class="info-list">
+            <div class="info">
+                <SPan class="info">Formation:</SPan>
+                 <p class="reponse-info"><strong> Etudiante en genie informatique-niveau 1 </strong></p>
+            </div>
+            <div class="info">
+                <SPan class="info">Ecole:</SPan>
+                <p class="reponse-info"> <strong>Institut universitaire des technologies de Douala </strong></p>
+            </div>
+            <div class="info">
+                <SPan class="info">ville:</SPan>
+                <p class="reponse-info"> <strong>Douala</strong></p>
+            </div>
+            <div class="info">
+                <SPan class="info">Langue parlée:</SPan>
+                <p class="reponse-info"><strong>Francais</strong></p>
+            </div>
+                </div>
+            
+
+    </section>
+
+
+    <section class="formation" id="formation-en-cours">
+        <h2>Formation  </h2>
+        <div class="section-ligne"></div>
+
+        <div class="card-formation">
+            <div class="logo">🌐</div>
+            <div class="information" >
+                <h3>HTML-Les fondamentaux du web</h3>
+                <p>Structure des pages, balises, formulaire et semantique HTML5</p>
+            </div>
+             <div><button class="en-cours">En cours</button></div>
+
+
+        </div>
+        <div class="card-formation">
+            <div class="logo">🎨</div>
+            <div class="information">
+                <h3>CSS-Design et mise en forme </h3>
+                <p>Styles, couleurs, flexbox, responsivedesign et animation </p>
+            </div>
+            <div><button class="en-cours">En cours</button></div>
+            </div>
+        </div>
+
+        <div class="card-formation">
+            <div class="logo">🖥️</div>
+            <div class="information">
+                <h3>FIGMA-Les bases du UI/UX design</h3>
+                <p>Maquette, wireframes, components</p>
+            </div>
+           <div><button class="en-cours">En cours</button></div>
+            </div> 
+        </div>
+
+
+
+    </section>
+
+
+    <section class="compétences" id="mescompétences">
+
+        <h2>Mes compétences</h2>
+        <div class="section-ligne"></div>
+
+
+        <div class="competences-grille">
+
+
+         <div class="card-competence">
+            <h3>HTML</h3>
+            <span><button class="pourcentage html-bar" ></button> <div class="progression">Intermediaire-70%</div></span>
+          </div> 
+        
+
+
+        
+            <div class="card-competence">
+           <h3>CSS</h3>
+            <span><button class="pourcentage CSS-bar"></button> <div class="progression">Debutante-30%</div></span> 
+            </div>
+
+        
+            <div class="card-competence">
+             <h3>Java-scipt</h3>
+            <span><button class="pourcentage Java-scipt-bar"></button> <div class="progression">Debutante-10%</div> </span>
+            </div>
+
+        
+            <div class="card-competence">
+            <h3>Figma</h3>
+            
+           <span> <button class="pourcentage Figma-bar"></button> <div class="progression">Intermediaire-60%</div> </span>
+           </div>
+        </div>
+
+        
+
+    </section>
+
+
+    <Section class="projet" id="Mes projets" >
+        <h2>Mes projets</h2>
+        <div class="section-ligne"></div>
+        <div class="Mesprojets" style="display: flex;">
+        <div class="projet1" id="site figma">
+            <img src="./mes-images/prototype figma du site de cinéma.png" alt="SITE DE RESERVATION DE TICKET EN LIGNE" class="images">
+           <div class="description"><h5>PROTOTYPE FIGMA . 2026</h5>
+            <div >Site de reservation de ticket de cinéma en ligne <br> <div style="color: red;"> <strong>Ciné-ticket</strong></div></div>            <p>Conception d'une maquette pou un site permettant de consulter les films, choisir une séance et réserver des places en ligne .</p> </div>
+            <button class="button"  style="background-color: white;border-radius: 50px;height: 40px;> <a href="https://www.figma.com/design/jpbd2K6Lf3XVbzOwD0yngz/Site-de-r%C3%A9servation-des-tickets-de-cin%C3%A9ma?node-id=83-7&t=j1azztsplCdAVfb2-1" target="_blank" style="text-decoration: none;">voir le projet</a></button>
+        </div>
+
+        <div class="projet2" id="site de E-commerce">
+            <img src="./mes-images/site de vente de jean.png" alt="SITE DE E-commerce" class="images">
+            <div class="description2"><h5>SITE WEB. 2026</h5>
+            <div style="color: #38bdf8;">Site e-commerce -<strong>chesca-denim</strong></div>
+            <p>Site de vente en ligne de vetements  en denim: pages produit, panier et interface d'achat.</p>
+            <button style="background-color: white;border-radius: 50px;height: 40px;"><a href="https://franchescaadi.github.io/chesca-denim/" target="_blank" style="text-decoration:none;">Voir le projet</a></button></div>
+
+
+        </div>
+        </div>
+
+
+</Section>
+
+
+<section class="contact" id="contact">
+    <div class="MESPROJETS">
+        <h2>Me conctater</h2>
+        <div class="separation-ligne"></div>
+        <p>Vous voulez  me contater pour un stage ou un projet? N'hesitez pas à m'écrire !</p>
+       <div> <img
+              src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=mailto:adidigue237@icloud.com"
+             alt="QR code email"> <p>scannez ce QR code pour m'envoyer un mail </p>  </div>
+    </div>
+
+    <div class="reseaux">
+      <a href="https://www.linkedin.com/in/franchesca-adidigue-063a913a2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"  class="lien-reseau" target="_blank">🔗 LinkedIn</a>
+      <a href="https://github.com/Franchescaadi" class="lien-reseau" target="_blank">🐙 GitHub</a>
+      <a href="#" class="lien-reseau">📄 Télécharger mon CV</a>
+      <a href="mailto:adidigue237@icloud.com"> 📧Adresse e-mail</a>
+    </div>
+  </section>
+
+
+</section>
+
+<section class="footer">
+    <p>© 2026 ADIDIGUE Franchesca — Étudiante en Génie Informatique</p>
+
+</section>
+
+    
+
+
+    
+</body>
+</html>
+
